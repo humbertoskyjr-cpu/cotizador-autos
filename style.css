@@ -125,3 +125,25 @@ input:focus {
     transform: translateY(-3px);
     box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
 }
+#btn-calcular {
+    position: relative;
+    overflow: hidden;
+    /* ... (mantén tus otros estilos del botón) ... */
+}
+
+#btn-calcular::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 20%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.4);
+    transform: rotate(30deg);
+    transition: 0s;
+}
+
+#btn-calcular:hover::after {
+    left: 120%;
+    transition: 0.6s;
+}

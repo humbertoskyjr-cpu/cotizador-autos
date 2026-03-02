@@ -1,0 +1,121 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; 
+    color: #333333; 
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #003366; /* Un azul profundo y corporativo */
+    text-align: center;
+    border-bottom: 2px solid #003366;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #444444;
+}
+
+ul {
+    background-color: #ffffff;
+    padding: 20px 20px 20px 40px;
+    border-radius: 8px; /* Suaviza las esquinas, da un toque moderno */
+    border-left: 6px solid #cc0000; /* Un acento rojo agresivo para destacar el motor y la tracción */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Una sombra sutil para darle profundidad */
+}
+
+li {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.intro {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+.showroom-container {
+    display: flex; /* ¡La magia ocurre aquí! Transforma la caja en un contenedor flexible */
+    flex-direction: row; /* Coloca los elementos en fila (de izquierda a derecha) */
+    justify-content: center; /* Centra las tarjetas en la pantalla */
+    gap: 30px; /* Crea un espacio de 30px entre las tarjetas */
+}
+
+.specs-card, .action-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    flex: 1; /* Le dice a ambas tarjetas que ocupen exactamente el mismo ancho */
+    max-width: 400px; /* Evita que se estiren demasiado en pantallas gigantes */
+}
+
+/* Estilizando el botón para que parezca real */
+.btn-cotizar {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-cotizar:hover {
+    background-color: #cc0000; /* Cambia a rojo al pasar el mouse por encima */
+}
+
+.precio {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #cc0000;
+}
+@media (max-width: 768px) {
+    /* Estas reglas SOLO se aplican si la pantalla mide 768 píxeles de ancho o menos (tamaño tablet o celular) */
+    
+    .showroom-container {
+        flex-direction: column; /* Apila las tarjetas verticalmente */
+        align-items: center; /* Centra las tarjetas en la pantalla del celular */
+    }
+
+    .specs-card, .action-card {
+        width: 100%; /* Hace que las tarjetas ocupen todo el ancho disponible */
+        max-width: none; /* Quita el límite de ancho que le pusimos antes */
+    }
+}
+/* Estilos rápidos para el formulario */
+.formulario label { display: block; margin-top: 15px; font-weight: bold; }
+.formulario input { width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+#btn-whatsapp {
+    background-color: #25d366; /* Verde oficial de WhatsApp */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    display: none; /* Se mantiene oculto hasta que se calcula */
+    width: 100%; /* Para que ocupe todo el ancho del formulario */
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#btn-whatsapp:hover {
+    background-color: #128c7e; /* Un verde más oscuro al pasar el mouse */
+    transform: scale(1.02); /* Crece un poquito */
+}
+
+/* Estilo para el selector de modelos (para que combine) */
+#modelo-auto {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}

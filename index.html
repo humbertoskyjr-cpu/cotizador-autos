@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cotizador Digital - Grupo Moracosta</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>COTIZACION</h1>
+        <p class="intro">Descubre el SUV diseñado para dominar cualquier Terreno,combinando potencia extrema, tecnología de punta y la garantía de Grupo Moracosta.</p>
+        <div class="showroom-container">
+            <div class="specs-card>">
+                <h2>Especificaciones técnicas</h2>
+                <ul>
+                    <li>MOTOR 1.5cc</li>
+                    <li>TRACCIÓN 4X2</li>
+                    <li>DISEÑO MODERNO</li>
+                </ul>
+        </div>
+
+        <div class="action-card">
+            <h2>Cotizador Rápido</h2>
+            
+            <div class="formulario">
+                <label>Precio del Vehículo ($):</label>
+                <input type="number" id="precio-auto" value="17990" readonly>
+                
+                <label>Tu Entrada ($):</label>
+                <input type="number" id="entrada-auto" placeholder="Ej: 3600">
+
+                <label>Plazo en meses:</label>
+                <input type="number" id="plazo-meses" placeholder="Ej:72">
+                <label for="modelo-auto">Modelo del vehículo:</label>
+                <select id="modelo-auto">
+                    <option value="Arrizo 5 Pro Max">Arrizo 5 Pro Max</option>
+                    <option value="Tiggo 2 Pro Max">Tiggo 2 Pro Max</option>
+                    <option value="Tiggo 4 Pro Comfort">Tiggo 4 Pro Comfort</option>
+                    <option value="Tiggo 7 Pro Max">Tiggo 7 Pro Max</option>
+                </select>
+            </div>
+
+            <button class="btn-cotizar" id="btn-calcular">Calcular Cuota</button>
+            <button id="btn-whatsapp" style="display:none; background-color: #25d366; color: white;">
+                Enviar cotización por WhatsApp
+            </button>
+            <button id="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Enviar cotización por WhatsApp
+            </button>
+            <p id="resultado-cotizacion" class="precio">Saldo a financiar: $0</p>
+        </div>
+       <script src="app.js"></script>
+</body>
+</html>

@@ -147,3 +147,42 @@ input:focus {
     left: 120%;
     transition: 0.6s;
 }
+/* --- Estilos para Celulares (Responsive) --- */
+
+/* Cuando la pantalla sea menor a 768px (móviles) */
+@media screen and (max-width: 768px) {
+    body {
+        /* Permitimos que se pueda hacer scroll hacia abajo si el contenido es largo */
+        display: block; 
+        padding: 20px;
+        align-items: flex-start; /* Evita que se centre verticalmente */
+    }
+
+    /* La tarjeta ocupará el 100% del ancho disponible */
+    .card-cotizador {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto; /* Centramos la tarjeta horizontalmente */
+        box-sizing: border-box; /* Asegura que el padding no 'rompa' el ancho */
+        padding: 20px; /* Reducimos un poco el padding interno */
+    }
+
+    /* Ajustamos el tamaño de los títulos para que no sean tan grandes */
+    h1 {
+        font-size: 20px;
+        margin-top: 10px;
+    }
+
+    /* Si tenías un contenedor que dividía el texto y el formulario en dos columnas, lo cambiamos a una */
+    .contenedor-principal { 
+        display: flex;
+        flex-direction: column; /* Apila elementos uno sobre otro */
+        gap: 20px; /* Añade espacio entre el texto y el formulario */
+    }
+
+    /* Aseguramos que los inputs y botones ocupen todo el ancho */
+    input, select, #btn-calcular, #btn-whatsapp {
+        width: 100%;
+        font-size: 16px; /* Evita que iOS haga zoom automático al enfocar */
+    }
+}

@@ -147,6 +147,11 @@ input:focus {
     left: 120%;
     transition: 0.6s;
 }
+/* Estilo para resaltar que la tasa es un campo clave */
+#tasa-interes {
+    border-left: 4px solid #e74c3c;
+    font-weight: bold;
+}
 /* --- Estilos para Celulares (Responsive) --- */
 
 /* Cuando la pantalla sea menor a 768px (móviles) */
